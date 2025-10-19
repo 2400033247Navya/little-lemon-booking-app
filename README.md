@@ -1,70 +1,109 @@
-# Getting Started with Create React App
+# Little Lemon Restaurant Booking App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A complete React-based web application for the Little Lemon restaurant, featuring table booking functionality with form validation, accessibility features, unit tests, and responsive design.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- **Home Page**: Hero section, about section, and specials menu
+- **Booking System**: Functional booking form with validation
+- **Responsive Design**: Mobile-first approach with CSS Grid and Flexbox
+- **Accessibility**: ARIA labels, semantic HTML, keyboard navigation
+- **Unit Tests**: Comprehensive test coverage for form validation and components
+- **Form Validation**: Client-side validation with meaningful error messages
+- **Navigation**: React Router for seamless page transitions
 
-### `npm start`
+## Technologies Used
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- React 18
+- React Router DOM
+- Jest & React Testing Library
+- CSS3 with responsive design
+- HTML5 semantic elements
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Getting Started
 
-### `npm test`
+### Prerequisites
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Node.js (v14 or higher)
+- npm or yarn
 
-### `npm run build`
+### Installation
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/2400033247Navya/little-lemon-booking-app.git
+   cd little-lemon-booking-app
+   ```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+3. Start the development server:
+   ```bash
+   npm start
+   ```
 
-### `npm run eject`
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Running Tests
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+npm test
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Building for Production
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+npm run build
+```
 
-## Learn More
+## Project Structure
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```
+src/
+├── components/
+│   ├── Header.js & Header.css
+│   ├── Footer.js & Footer.css
+│   ├── BookingForm.js & BookingForm.css
+│   └── BookingForm.test.js
+├── pages/
+│   ├── Home.js & Home.css
+│   └── Booking.js & Booking.css
+├── utils/
+│   └── validation.js
+├── App.js & App.css
+├── index.js & index.css
+└── setupTests.js
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Form Validation
 
-### Code Splitting
+The booking form includes validation for:
+- Required fields (date, time, guests, occasion)
+- Date must not be in the past
+- Number of guests between 1-10
+- Proper form submission handling
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Accessibility Features
 
-### Analyzing the Bundle Size
+- Semantic HTML elements
+- ARIA labels and roles
+- Keyboard navigation support
+- Screen reader friendly
+- High contrast colors
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## Responsive Design
 
-### Making a Progressive Web App
+- Mobile-first approach
+- Breakpoints for tablet and desktop
+- Flexible layouts using CSS Grid and Flexbox
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## Contributing
 
-### Advanced Configuration
+This project was created as part of a Meta Front-End Developer Capstone course. For peer review purposes, the repository is set up with proper Git history and documentation.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## License
 
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
